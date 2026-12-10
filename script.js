@@ -27,7 +27,13 @@ const MISSIONS = [
     title: "SideQuests",
     href: "SideQuests.html",
     blurb: "ReflectionResponse, worksheets, and the Cipher activity."
-  }
+  },
+    {
+    id: "FinalProject",
+    title: "Final Project",
+    href: "final_project.html",
+    blurb: "The required pieces for the final project."
+  },
   // Copy template.html for a new page, then add its entry here, e.g.:
   // { id: "AppInventor_Part_II", title: "AppInventor Part II", href: "AppInventor_Part_II.html", blurb: "..." },
 ];
